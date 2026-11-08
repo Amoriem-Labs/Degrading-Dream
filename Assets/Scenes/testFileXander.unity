@@ -149,11 +149,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 563193084}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3c038667bf385842ae22340cdb58083, type: 3}
+  m_Script: {fileID: 11500000, guid: 7e9334f2ca699594186ddc5a98492122, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 10
-  groundDrag: 8
 --- !u!54 &563193086
 Rigidbody:
   m_ObjectHideFlags: 0
